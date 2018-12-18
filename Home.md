@@ -1,3 +1,3 @@
 # [Sistemi_Operativi] Hermes
+![](https://www.petitademas.com/wp-content/uploads/2016/06/hermes_loop.gif)
 
-1. [Project objective](https://github.com/EmanueleGiacomini/SO_Hermes/wiki/Objective)
