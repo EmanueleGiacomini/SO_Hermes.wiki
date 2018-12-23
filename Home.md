@@ -4,7 +4,7 @@
 ## Task
 Hermes' goal is to provide the user with a simple interface to control in both open and closed loops a servo motor.
 Using two nrf24l01 radio modules, it is possible to remote control the servo motor.
-The communication between the modules is * Error Checked * in order to avoid transmission and reception errors.
+The communication between the modules is **Error Checked** in order to avoid transmission and reception errors.
 The user will be able to set the motor's parameters like
 * pinout
 * PID parameters:
