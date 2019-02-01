@@ -1,5 +1,5 @@
 # [Sistemi_Operativi] Hermes
-![](https://www.petitademas.com/wp-content/uploads/2016/06/hermes_loop.gif) ![alt text](https://i.imgur.com/x3eCfw8.jpg)
+![](https://www.petitademas.com/wp-content/uploads/2016/06/hermes_loop.gif) ![alt text](https://i.imgur.com/ozRmS37.jpg)
 
 According to some, Hermes is considered the personification of the wind, in fact, he inherits: lightness, speed, inconstancy in purposes, joking mood.
 
