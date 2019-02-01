@@ -1,16 +1,11 @@
 # [Sistemi_Operativi] Hermes
-## Communication between multiple Arduino(s) with nrf24L01 radio modules
-According to some, Hermes is considered the personification of the wind, in fact, he inherits: lightness, speed, inconstancy in purposes, joking mood.
-
 ![](https://www.petitademas.com/wp-content/uploads/2016/06/hermes_loop.gif)
 
-## Table Of Contents
 * [Task](#Task)
 * [Pin Diagram](#pin_diagram)
 * [Project Structure](#project_structure)
-
 ***
-
+According to some, Hermes is considered the personification of the wind, in fact, he inherits: lightness, speed, inconstancy in purposes, joking mood.
 
 <a name="task"/>
 
