@@ -6,7 +6,9 @@ According to some, Hermes is considered the personification of the wind, in fact
 ## Task
 Hereme's goal is to provide a simple interface to control both in open and closed loop a brushed motor.
 Using two nrf24l01 radio modules, it is possible to remote control the servo motor.
+
 The communication between the modules is **Error Checked** in order to avoid transmission and reception errors.
+
 The user will be able to receive incoming data from the motor, and to set the following parameters:
 * Motor pinout
 * PID parameters:
