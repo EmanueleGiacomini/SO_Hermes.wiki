@@ -7,15 +7,15 @@ According to some, Hermes is considered the personification of the wind, in fact
 Hereme's goal is to provide a simple interface to control both in open and closed loop a brushed motor.
 Using two nrf24l01 radio modules, it is possible to remote control the servo motor.
 The communication between the modules is **Error Checked** in order to avoid transmission and reception errors.
-The user will be able to set the motor's parameters like
-* pinout
+The user will be able to receive incoming data from the motor, and to set the following parameters:
+* Motor pinout
 * PID parameters:
     * Kp
     * Ki
     * Kd
 
-And will be able to see communication stats like transmitted/received packets and communication errors
-In the future, we will implement the retransmission of lost packets
+It will be possible to see communication stats like transmitted/received packets and communication errors and
+we will also implement the retransmission of lost packets.
 
 ## Pin Diagram
 I/O from Arduino's view
