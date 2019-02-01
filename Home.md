@@ -3,6 +3,16 @@
 According to some, Hermes is considered the personification of the wind, in fact, he inherits: lightness, speed, inconstancy in purposes, joking mood.
 
 ![](https://www.petitademas.com/wp-content/uploads/2016/06/hermes_loop.gif)
+
+## Table Of Contents
+* [Task](#Task)
+* [Pin Diagram](#pin_diagram)
+* [Project Structure](#project_structure)
+
+***
+
+
+<a name="task"/>
 ## Task
 Hereme's goal is to provide a simple interface to control both in open and closed loop a brushed motor.
 Using two nrf24l01 radio modules, it is possible to remote control the servo motor.
@@ -19,6 +29,8 @@ The user will be able to receive incoming data from the motor, and to set the fo
 It will be possible to see communication stats like transmitted/received packets and communication errors and
 we will also implement the retransmission of lost packets.
 
+<a name="pin_diagram"/>
+
 ## Pin Diagram
 I/O from Arduino's view
 *  nrf24L01
@@ -30,6 +42,7 @@ I/O from Arduino's view
     *  Register map:
         * (O) CE    -> Chip that sets RX or TX mode
     
+<a name="project_structure"/>
 
 ## Project Structure
 TODO
