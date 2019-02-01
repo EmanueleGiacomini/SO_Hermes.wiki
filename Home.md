@@ -1,10 +1,10 @@
 # [Sistemi_Operativi] Hermes
-## Communication between multiple Arduino(s) with nrf24L01 radio module
-According to some, Hermes is considered the personification of the wind, in fact he inherits: lightness, speed, inconstancy in purposes, joking mood.
+## Communication between multiple Arduino(s) with nrf24L01 radio modules
+According to some, Hermes is considered the personification of the wind, in fact, he inherits: lightness, speed, inconstancy in purposes, joking mood.
 
 ![](https://www.petitademas.com/wp-content/uploads/2016/06/hermes_loop.gif)
 ## Task
-Hermes' goal is to provide the user with a simple interface to control in both open and closed loops a servo motor.
+Hereme's goal is to provide a simple interface to control both in open and closed loop a brushed motor.
 Using two nrf24l01 radio modules, it is possible to remote control the servo motor.
 The communication between the modules is **Error Checked** in order to avoid transmission and reception errors.
 The user will be able to set the motor's parameters like
@@ -15,7 +15,7 @@ The user will be able to set the motor's parameters like
     * Kd
 
 And will be able to see communication stats like transmitted/received packets and communication errors
-In the future we will implement re transmission of lost packets
+In the future, we will implement the retransmission of lost packets
 
 ## Pin Diagram
 I/O from Arduino's view
