@@ -20,10 +20,15 @@ The functions that we are going to build are mainly 3:
 * Read from SPI (in RX mode)
 * Write to SPI (in TX mode)
 
+We will now analyze these 3 functions in a "light" manner. Further details can be found in the code.
 ### Initialization
+To initialize the module we have to set CSN and CE pin as output, correspondingly in low and high state. We have also to initialize the SPI. We can then set the power level of the module (palevel) and the data rate of the communication (up to 2Mbps). The last things to do are to enable the 6 pipes (assuming we use all of them) using the addresses and the payload size and also set the default tx address. We conclude by setting the module in RX mode: we will change this to TX mode if needed.
 
 ### Read
-
+We can actually read something we receive in a really simple way. Assuming we are in RX mode (last step of the initialization) all we have to do is to set low CSN pin to temporarily listen on the SPI port for data (SPDR) and send a RX read payload command. After that we can read byte by byte on the SPI and store everything in a buffer. When the process ends we have to set CSN to high again.
+ 
 ### Write
+Transmitting data to another nRF24L01 module is similar to the receiving process with the difference that we need to set the chip in TX mode. After, we have to set CSN pin to low to send a TX write payload command to the SPI. We can now send byte by byte on the SPI and when we have finished we will set CSN pin to high. Now that the packet is ready we can transmit it to the selected receiver setting CE to high, then waiting some microseconds (like 15), and then setting CE to low. The last step is to change the mode to RX.
 
 ## nRF24L01 in action
+In our project we will transmit packets of a fixed size NRF24L01_PAYLOAD.
