@@ -1,5 +1,7 @@
 The nRF24L01 module is a single chip radio transceiver for the world wide 2.4-2.5 GHz ISM band. Output power, frequency channels, and protocol setup are easily programmable through a SPI interface. It supports 6-channel receiving, with a transmission speed of up to 2Mbps.
 
+![](https://components101.com/sites/default/files/component_pin/nRF24L01-Pinout.png)
+
 ***
 ## Pinout
 A nRF24L01 chip has a total of 8 pins to establish a communication with another sibling chip. We will use only 7 pins of the 8, leaving free the IRQ pin. This is the configuration of the 7 pins connected to our Mega2560:
