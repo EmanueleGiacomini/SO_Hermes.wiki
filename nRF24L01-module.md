@@ -1,4 +1,4 @@
-The nRF24L01 module is a single chip radio transceiver for the world wide 2.4-2.5 GHz ISM band. Output power, frequency channels, and protocol setup are easily programmable through a SPI interface. It supports 6-channel receiving, with a transmission speed of up to 2Mbps.
+The nRF24L01 module is a single chip radio transceiver for the world wide 2.4-2.5 GHz ISM band. Output power, frequency channels, and protocol setup are easily programmable through a SPI interface. It supports 6-channel receiving, with a transmission speed of up to 2Mbps. Further information is avaiable in the [datasheet](https://www.sparkfun.com/datasheets/Components/SMD/nRF24L01Pluss_Preliminary_Product_Specification_v1_0.pdf).
 
 ![](https://components101.com/sites/default/files/component_pin/nRF24L01-Pinout.png)
 
