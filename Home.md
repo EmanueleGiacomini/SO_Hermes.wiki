@@ -27,7 +27,7 @@ we will also implement the retransmission of lost packets.
 <a name="project_structure"/>
 
 ## Project Structure
-![](https://i.ibb.co/VBzNYK5/Hermes-scheme.jpg)
+![](https://i.ibb.co/mRbNrzr/Hermes-scheme.jpg)
 
 TODO
 
