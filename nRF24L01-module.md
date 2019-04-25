@@ -4,7 +4,7 @@ The nRF24L01 module is a single chip radio transceiver for the world wide 2.4-2.
 
 ***
 ## Pinout
-A nRF24L01 chip has a total of 8 pins to establish a communication with another sibling chip. We will use only 7 pins of the 8, leaving free the IRQ pin. This is the configuration of the 7 pins connected to our Mega2560:
+A nRF24L01 chip has a total of 8 pins to establish a communication with another sibling chip. We will use only 7 pins of the 8, leaving free the IRQ pin. This is the configuration of the 7 pins connected to our ATMega2560:
 
 * **GND**  -> GND
 * **VCC**  -> 3.3V
