@@ -21,7 +21,7 @@ The user will be able to receive incoming data from the motor, and to set the fo
     * Ki
     * Kd
 
-It will be possible to see communication stats like transmitted/received packets and communication errors and
+It will be possible to see communication stats like transmitted/received packets, communication errors and
 we will also implement the retransmission of lost packets.
   
 <a name="project_structure"/>
