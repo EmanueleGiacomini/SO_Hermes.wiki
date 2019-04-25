@@ -29,13 +29,13 @@ we will also implement the retransmission of lost packets.
 ## Project Structure
 ![](https://i.ibb.co/mRbNrzr/Hermes-scheme.jpg)
 
-The Hermes project consists of a computer, 2 Mega 2560, 2 nrf24l01 modules, a joystick and a handful of cables.
+The Hermes project consists of a computer, 2 ATMega2560, 2 nrf24l01 modules, a joystick and a handful of cables.
 Like in the picture, the communication is **full duplex** and there are mainly 3 roles: Host, Relay and Client.
 
 ### Host
 Composed of a pc and a USB connected joystick, it is the core of the structure. All the commands to control the motor start from here following joystick's pulses.
 ### Relay
-The second protagonist is composed of a Mega 2560 and an nrf24l01 module [correctly connected](https://github.com/EmanueleGiacomini/SO_Hermes/wiki/nRF24L01-module). It is USB connected to the pc and its task is to forward Host's messages to the Client via ether or viceversa.
+The second protagonist is composed of a ATMega2560 and an nrf24l01 module [correctly connected](https://github.com/EmanueleGiacomini/SO_Hermes/wiki/nRF24L01-module). It is USB connected to the pc and its task is to forward Host's messages to the Client via ether or viceversa.
 ### Client
 Last but not least, the Client has the same components as the Relay with a connected motor. It receives Host's packets from the Relay and directly controls the motor using the parameters that were provided in the transmission. It can also generates status packets to be sent to the Host.
 
