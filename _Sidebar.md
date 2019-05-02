@@ -1,5 +1,5 @@
 * [Home](https://github.com/EmanueleGiacomini/SO_Hermes/wiki)
 * [UART and SPI](https://github.com/EmanueleGiacomini/SO_Hermes/wiki/UART-and-SPI)
 * [nRF24L01 module](https://github.com/EmanueleGiacomini/SO_Hermes/wiki/nRF24L01-module)
-* [Motor control](https://github.com/EmanueleGiacomini/SO_Hermes/wiki/Motor-Control)
+* [Joint System](https://github.com/EmanueleGiacomini/SO_Hermes/wiki/Motor-Control)
 * [Reference](https://github.com/EmanueleGiacomini/SO_Hermes/wiki/Reference)
