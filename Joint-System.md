@@ -22,7 +22,6 @@ The Direct mode let the user control the joint in direct PWM mode or Open loop m
 
 The PID mode will enable a closed feedback loop between the joint and the encoder module, therby garanting a precise encoder ticks per cycle.
 
-![](https://upload.wikimedia.org/wikipedia/en/thumb/1/11/PID-feedback-loop-v1.png/640px-PID-feedback-loop-v1.png)
 
 ## Status
 Status interface gives the user status data of the joint.
@@ -62,3 +61,60 @@ Except the Encoder Index, each of the other interfaces is represented by a speci
 * Control -> MotorControlPacket
 * Status -> MotorStatusPacket
 * Params -> MotorParamsPacket
+
+***
+
+# PID System
+
+![](https://upload.wikimedia.org/wikipedia/en/thumb/1/11/PID-feedback-loop-v1.png/640px-PID-feedback-loop-v1.png)
+
+The PID control system is a feedback loop system used to control (usually industrial) processes. It works by computing an error **e(t)** by comparing the desired speed (or setpoint) with the measured speed
+
+_e(t) = ds - ms_
+
+The output of the system is formed by 3 different components:
+
+* Proportional
+* Integrative
+* Derivative
+
+It is possible to fine tune the PID behaviour by editing its 3 main parameters (Kp, Ki, Kd).
+
+## Proportional
+The proportional control (__P__) is the most straightforward: high error means high output.
+The output formula is:
+
+_outP=Kp*e_
+
+This control alone cannot ensure the convergence to 0 of the error. A low Kp results in an high steady state error; on the other hand an high Kp causes oscillations of the systems, if not unstability. In order to fix this, I and D controls are used.
+
+![](https://circuitdigest.com/sites/default/files/inlineimages/u/PID-controller-Proportional-response.png)
+
+## Integral
+The Integral control is used to reduce the steady state error to 0. It works by integrating the error over time, ensuring a convergence to zero in a finite ammount of time (can become a large ammount of time). The output formula is:
+
+_outI(t)=outI(t-1) + Ki*e*dt_
+
+The I system alone can be used to control a process, but usually in a slow time. This is why often PI control system are used.
+
+![](https://circuitdigest.com/sites/default/files/inlineimages/u/PID-controller-Integral-response.png)
+
+## Derivative
+The derivative control output is proportional to the change of error in respect of time. This ensures a rapid response in case of rapid error variations. The output formula is:
+
+_outD(t)=Kd*(e(t)-e(t-1))/dt_
+
+The D control alone cannot be used to control a process, as it cannot correct steady state errors. This is why PD or PID systems must be used.
+
+![](https://circuitdigest.com/sites/default/files/inlineimages/u/PID-controller-Derivative-response.png)
+
+## PID Output
+The final formula for the PID output is:
+
+    outPID=Kp*e + Sum(Ki*e(i)*dt)[i in 0,t] + Kd*(e(t)-e(t-1))/dt
+
+In order not to create instability, the outPid has been clamped to the integer interval [-255, 255], making encoding to PWM signals easier.
+
+Also the integral component has been clamped to the same interval, in order to limit its divergence
+
+![](https://circuitdigest.com/sites/default/files/inlineimages/u/Disturbance-Rejection-by-PID-controller-tunner.png)
