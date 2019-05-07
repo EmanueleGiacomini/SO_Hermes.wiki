@@ -83,7 +83,7 @@ __In Linux Terminal__
 
 It is possible now to run __hermes_host.elf__. You will need to connect your joystick device and hermes relay via USB.
 
-Usually the serial device is _/dev/ttyACM0_ and the joystick device is _/dev/js0_
+Usually the serial device is _/dev/ttyACM0_ and the joystick device is _/dev/input/js0_
 
 __In Linux Terminal__
 
