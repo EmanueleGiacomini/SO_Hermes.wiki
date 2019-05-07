@@ -70,7 +70,7 @@ Except the Encoder Index, each of the other interfaces is represented by a speci
 
 The PID control system is a feedback loop system used to control (usually industrial) processes. It works by computing an error **e(t)** by comparing the desired speed (or setpoint) with the measured speed
 
-_e(t) = ds - ms_
+    e(t) = ds - ms
 
 The output of the system is formed by 3 different components:
 
@@ -84,16 +84,16 @@ It is possible to fine tune the PID behaviour by editing its 3 main parameters (
 The proportional control (__P__) is the most straightforward: high error means high output.
 The output formula is:
 
-_outP=Kp*e_
+    outP=Kp*e
 
 This control alone cannot ensure the convergence to 0 of the error. A low Kp results in an high steady state error; on the other hand an high Kp causes oscillations of the systems, if not unstability. In order to fix this, I and D controls are used.
 
 ![](https://circuitdigest.com/sites/default/files/inlineimages/u/PID-controller-Proportional-response.png)
 
-## Integral
+## Integrative
 The Integral control is used to reduce the steady state error to 0. It works by integrating the error over time, ensuring a convergence to zero in a finite ammount of time (can become a large ammount of time). The output formula is:
 
-_outI(t)=outI(t-1) + Ki*e*dt_
+    outI(t)=outI(t-1) + Ki*e*dt
 
 The I system alone can be used to control a process, but usually in a slow time. This is why often PI control system are used.
 
@@ -102,9 +102,11 @@ The I system alone can be used to control a process, but usually in a slow time.
 ## Derivative
 The derivative control output is proportional to the change of error in respect of time. This ensures a rapid response in case of rapid error variations. The output formula is:
 
-_outD(t)=Kd*(e(t)-e(t-1))/dt_
+    outD(t)=Kd*(e(t)-e(t-1))/dt
 
 The D control alone cannot be used to control a process, as it cannot correct steady state errors. This is why PD or PID systems must be used.
+
+The 1/dt value has been precomputed in order to speed up the handling... It is accessible from the _idt_ value.
 
 ![](https://circuitdigest.com/sites/default/files/inlineimages/u/PID-controller-Derivative-response.png)
 
