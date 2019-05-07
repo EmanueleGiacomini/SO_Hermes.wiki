@@ -86,6 +86,7 @@ It is possible now to run __hermes_host.elf__. You will need to connect your joy
 Usually the serial device is _/dev/ttyACM0_ and the joystick device is _/dev/input/js0_.
 
 If you want to enable the GUI you have to download the gtk library:
+
 ```sudo apt install libgtk-3-dev```
 
 You can now use it setting _gui-enable_ to 1. If you don't need it _gui-enable_ must be set to 0.
