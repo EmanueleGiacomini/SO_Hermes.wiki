@@ -5,6 +5,7 @@ According to some, Hermes is considered the personification of the wind, in fact
 
 * [Task](#Task)
 * [Project Structure](#project_structure)
+* [Installation Guide](#install-guide)
 ***
 <a name="task"/>
 
@@ -38,4 +39,56 @@ Composed of a pc and a USB connected joystick, it is the core of the structure. 
 The second protagonist is composed of a ATMega2560 and an nRF24L01 module [correctly connected](https://github.com/EmanueleGiacomini/SO_Hermes/wiki/nRF24L01-module). It is USB connected to the pc and its task is to forward Host's messages to the Client using nRF24L01 via ether or viceversa.
 ### Client
 Last but not least, the Client has the same components as the Relay with a connected motor. It receives Host's packets from the Relay and directly controls the motor using the parameters that were provided in the transmission. It can also generates status packets to be sent to the Host.
+
+<a name="install-guide"/>
+
+## Installation guide
+In order to install Hermes you have to clone it first: 
+
+__In Linux Terminal__
+
+    git clone https://github.com/EmanueleGiacomini/SO_Hermes.git
+    cd SO_Hermes
+
+
+Inside you will find two build folders:
+
+* firmware_build/atmega2560
+* host_build
+
+### Firmware
+In order to compile the client code, plug the client module and follow the instructions. Replace _<serial-dev>_ with the device where the relay is connected to (ex: /dev/ttyACM0):
+
+__In Linux Terminal__
+
+    cd firmware_build/atmega2560
+    make hermes_client.hex AVRDUDE_PORT=<serial-dev>
+    make clean
+
+Now unplug the client and plug in the relay module. Again follow the instructions and replace _<serial-dev>_ with the device where the relay is connected to:
+
+__In Linux Terminal__
+
+    make hermes_relay.hex AVRDUDE_PORT=<serial-dev>
+    make clean
+    cd ../../
+
+### Host
+In order to compile the host .elf files simply:
+
+__In Linux Terminal__
+
+    cd host_build
+    make
+
+It is possible now to run __hermes_host.elf__. You will need to connect your joystick device and hermes relay via USB.
+
+Usually the serial device is _/dev/ttyACM0_ and the joystick device is _/dev/js0_
+
+__In Linux Terminal__
+
+    ./hermes_host.elf <serial-dev> <js-dev>
+
+
+
 
